@@ -1,6 +1,7 @@
 """Write the studio's delay excuse to /output/entry.txt.
 
-One sentence in the voice of a blog post that is quietly going wrong.
+One sentence in the voice of a blog post that is quietly going wrong; the
+last clause carries the joke.
 """
 
 import os
